@@ -1,5 +1,8 @@
 # General stuff
 * [[Important Links]]
-* [[How To run the app]]
+* [[How to run the app]]
 
 # Papers
+* [[How to write a summary]]
+## Summaries
+* [[The “Bubble” Technique]]
