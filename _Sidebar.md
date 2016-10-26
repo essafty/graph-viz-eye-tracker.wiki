@@ -1,5 +1,8 @@
-# General stuff
+# Project Management
 * [[Important Links]]
+* [[Regular Meetings]]
+
+# Development
 * [[How to run the app]]
 
 # Papers
