@@ -1,3 +1,7 @@
+# Unity App
+The Unity App is installed `add computer name here` (the computer attachted to the iSpace).
+Open it in Unity and press `Ctrl + B` to start the build. 
+
 # EyeTracker (Pupil-labs python software)
 - open a terminal and execute 
 `$ pupil`
