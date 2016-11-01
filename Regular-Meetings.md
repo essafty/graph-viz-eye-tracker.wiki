@@ -1,4 +1,4 @@
-We have the regular meetings at `insert date here`.
+We have the regular meetings Wednesdays, 12:15.
 
 Please come prepared to all meetings. Prepare (short) answers to the following questions:
 
