@@ -13,8 +13,10 @@ Open it in Unity and press `Ctrl + B` to start the build.
 - after you started the unity project in fullscreen you can use the function to "detect the surface", while wearing the eyetracker and looking at the screen.
 - Afterwards start the "udp server" plugin in pupil-labs and it should be up and running.
 
-General -> Dection and Mapping Mode: 3D
-SurfaceTracker -> 3D-Localization enabled
+#### Extras: 
+- General -> Dection and Mapping Mode: 3D
+- SurfaceTracker -> 3D-Localization enabled
+- Set Camera sensor settings to 1920x1080 before calibration 
 
 # Troubleshoot
 - if no data is received in the unity app, check the ip in the udp server plugin on the pupil-labs side and check the firewall on the pc with unity
