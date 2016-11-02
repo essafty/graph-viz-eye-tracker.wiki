@@ -1,5 +1,5 @@
 # Intrinsic Calibration
-The camera (world) needs to be calibrated intrinsicly.
+The camera (world) needs to be calibrated intrinsicly. Use the 22 inch monitors. (Calibrate on the screen where Unity will run)
 
 * Open Pupil
 * General: Detection Mapping Mode 2D
