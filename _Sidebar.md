@@ -7,9 +7,9 @@
 * [[How to run the app]]
 * [[Calibration]]
 * [[Unity Ubuntu]]
+* [[Versions used]]
 
 # Papers
-* [[Versions used]]
 * [[How to write a summary]]
 
 ## Summaries
