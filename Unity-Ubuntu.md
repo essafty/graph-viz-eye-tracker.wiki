@@ -4,3 +4,7 @@ If you try to install and start unity (with the .deb pakacke ad dpkg -i unity.xx
 
 To resolve that you need to create the local cache folder for npm with
 `mkdir -p /home/hci/.local/share/unity3d/Packages/`
+
+-------
+
+Start as *root*.
