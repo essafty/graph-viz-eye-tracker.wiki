@@ -9,3 +9,4 @@ To resolve that you need to create the local cache folder for npm with
 
 * Start as *root*.
 * Patience for the build process is required. It will look like it's crashed, however it's just super slow.
+* Unity3D can be started from the terminal with `unity3d`
