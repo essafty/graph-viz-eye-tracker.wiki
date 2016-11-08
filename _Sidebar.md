@@ -6,7 +6,7 @@
 # Development
 * [[How to run the app]]
 * [[Calibration]]
-* [[Unity Ubuntu]]
+* [[Unity on Ubuntu]]
 * [[Versions used]]
 
 # Papers
