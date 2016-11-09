@@ -13,5 +13,15 @@ The Hapring was manufactured using the 3D printing to make a comfortable and rel
 The latency measurement is done by sending vibration signal through UDP port and measuring the time, which was 23ms and this latency is acceptable for common interactive tasks.
 The Hapring can be integrated with Stereoscopic multi-touch tabletops, head mounted device and Leap Motion. 
 
+##Quaternions
+Quaternions represent orientations and rotations of objects in three dimensions. Quanternions are simple and avoid the problem of gimbal lock. When used to represent rotation is called *rotation quaternions* and which is used for representing orientation is called *orientation quaternions*.
+Quternions give a simple way to encode the axis-angle representation in four numbers.
+A Euclidean vector such as (2, 3, 4) or (ax, ay, az) can be rewritten as 2 i + 3 j + 4 k or ax i + ay j + az k, where i, j, k are unit vectors representing the three Cartesian axes. A rotation through an angle of θ around the axis defined by a unit vector
+u =(ux+uy+uz)
+can be represented by a quaternion.
+q=cos(theta/2)+(ux+uy+uz)sin(theta/2)
+
+
+
 
 
