@@ -63,35 +63,3 @@ options(contrasts=c("contr.sum", "contr.poly"))
 aov <- Anova(model, idata=data.frame(design), idesign=~design, type="III")
 summary(aov, multivariate=F)summary(aov, multivariate=F)
 
-Solution:Univariate Type III Repeated-Measures ANOVA Assuming Sphericity
-
-		SS num Df Error SS den Df      F    Pr(>F)    
-(Intercept) 253.50      1   5.1667      7 343.45 3.304e-07 ***
-design       22.75      2  14.5833     14  10.92  0.001388 ** 
----
-Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1 
-
-
-Mauchly Tests for Sphericity
-
-	   Test statistic p-value
-design        0.63791 0.25958
-
-
-Greenhouse-Geisser and Huynh-Feldt Corrections
- for Departure from Sphericity
-
-	GG eps Pr(>F[GG])   
-design 0.73417    0.00452 **
----
-Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1 
-
-	HF eps Pr(>F[HF])   
-design 0.88099   0.002349 **
----
-Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1 
-
-
-
-
-
