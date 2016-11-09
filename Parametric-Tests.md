@@ -19,7 +19,7 @@ alternative hypothesis: true difference in means is not equal to 0
 sample estimates:
 mean of the differences 
                    -1.4 
---------------------------------------------------------------------------------------------------------------------------
+######################################################################################################################
 ##Unpaired t-test
 
 Unpaired t-test is used to compare two unpaired groups with normal distribution-
@@ -41,7 +41,7 @@ sample estimates:
 mean of x mean of y 
       2.0       3.4 
 
---------------------------------------------------------------------------------------------------------------------------
+########################################################################################################################
 ## Analysis of Variance (ANOVA)
 
 Analysis of Variance (ANOVA) is one statistical test commonly used in HCI research.ANOVA is a method to compare multiple linear models. Test the difference in means among more than two groups. when you want to compare user performance of three interaction techniques, ANOVA is one of the methods used.
