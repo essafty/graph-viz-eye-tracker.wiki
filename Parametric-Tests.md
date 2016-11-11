@@ -3,12 +3,12 @@
 Paired t-test is used to compare two paired groups which have normal distribution.
 In paired t-test we will look at the differences between the two groups and then use one-sample t-test.
 Paired t-test is used when each participant contributed to a data point for each of the two groups.
-
+```
 value<-c(1,1,2,3,1,3,2,4,1,2,6,5,1,3,5,1,2,3,4,4)
 group<-c(0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1)
 data<-data.frame(group, value)
 t.test(data[data["group"]==0,2], data[data["group"]==1,2], paired=T)
-
+```
 Solution: 	Paired t-test
 
 data:  data[data["group"] == 0, 2] and data[data["group"] == 1, 2]
