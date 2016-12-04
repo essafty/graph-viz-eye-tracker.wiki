@@ -1,18 +1,18 @@
 #t -test
 
-t-test is a standard statistical test to compare the means of two groups.
-There are  types of t-test:
+The t-test is a standard statistical test to compare the means of two groups.
+There are three types of t-test:
 
 1. One Sample t-test:-Comparing one group to a hypothetical value.\p
 2. Unpaired t-test:-Comparing two unpaired groups.
 3. Paired t-test:-Comparing two paired groups.
 
-In this project we are using Unpaired t-test for comparing activities between keyboard-mouse and haptic-pupil eye.
+In this, project we are using an unpaired t-test for comparing activities between keyboard-mouse and the haptic-pupil eye.
 
 ##Unpaired t-test
 
 Unpaired t-test is used to compare two unpaired groups with normal distribution-
-In Unpaired t-test we simply compare the two groups and build a model for each group and see if there is a difference. One assumption is made while using unpaired t-test about the homogeneity of variances, i.e., the variances of the population of two groups are equal.
+In Unpaired t-test, we simply compare the two groups and build a model for each group and see if there is a difference. One assumption is made while using unpaired t-test about the homogeneity of variances, i.e., the variances of the population of two groups are equal.
 
 ```
 data = dataFrame[,c( 
@@ -61,10 +61,10 @@ mean of x mean of y
 If the means are significantly different, we can say that the variable being manipulated, and the Independent Variable (IV), has an effect on the Dependent Variable (DV).
 
 
-*Independent Variables-An independent variable, is also called an experimental variable, that is being manipulated in an experiment in order to observe the effect on a dependent variable, sometimes called an outcome variable.
+*Independent Variables-An independent variable is also called an experimental variable, that is being manipulated in an experiment in order to observe the effect on a dependent variable, sometimes called an outcome variable.
 The independent variables considered in our experiment are Bubble Size and Graph Size.
 
-* Dependent Variables-The dependent variable is simply that, a variable that is dependent on an independent variables. 
+* Dependent Variables-The dependent variable is simply that, a variable that is dependent on independent variables. 
 The dependent variables considered in our experiment are Selection Time, Error Rate and Orientation Time.
 
 #######################################################################################################################
@@ -102,7 +102,7 @@ Residuals   100 180.84  1.8084
 
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot.png?raw=true "ANOVA for Selection Time")
 
-In the above image we see  that the means are almost same, and this does not give a significant information about the data for the selection time.
+In the above image, we see  that the means are almost same, and this does not give a significant information about the data for the selection time.
 
 ````
 aov3 <- aov(DV3 ~ Condition, data)
@@ -117,7 +117,13 @@ Residuals   100 188.45   1.885
 ````
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot01.png?raw=true "ANOVA for Orientation Time")
 
+##########################################################################################################################
+##Visualisation
 
+From a plot, we must be able to explain three attributes : Raw data, Descriptive statistics, and Inferential data.
+This is provided by pirate plots.The pirate plot goes beyond existing plots by combining Raw data, Descriptive statistics and Inferential statistics into a single elegant plot.
 
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot02.png?raw=true "ANOVA for Selection Time")
 
+From the above, pirate plot, we can see the mean and the standard deviation for each condition.
 
