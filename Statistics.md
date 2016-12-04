@@ -102,5 +102,20 @@ Residuals   100 180.84  1.8084
 
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot.png?raw=true "ANOVA for Selection Time")
 
+In the above image we see  that the means are almost same, and this does not give a significant information about the data for the selection time.
+
+````
+aov3 <- aov(DV3 ~ Condition, data)
+summary(aov3)
+plot3<-boxplot(DV3 ~ Condition, data, main="Orientation Time", 
+               xlab="Condition", ylab="DV3")
+````
+````
+ Df Sum Sq Mean Sq F value Pr(>F)
+Condition     1   3.96   3.955   2.099  0.151
+Residuals   100 188.45   1.885 
+````
+
+
 
 
