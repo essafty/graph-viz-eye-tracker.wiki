@@ -115,7 +115,7 @@ plot3<-boxplot(DV3 ~ Condition, data, main="Orientation Time",
 Condition     1   3.96   3.955   2.099  0.151
 Residuals   100 188.45   1.885 
 ````
-
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot01.png?raw=true "ANOVA for Orientation Time")
 
 
 
