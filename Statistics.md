@@ -100,7 +100,7 @@ Residuals   100 180.84  1.8084
 
  A 1-Way ANOVA can help us find out if the means for each group / condition are significantly different from one another or if they are relatively the same. If the means are significantly different, we can say that the Independent Variable (IV), has an effect on the Dependent Variable (DV). 
 
-![Alt Text](file:///C:\\Users\\student\\Documents\\Rplot.png?raw=true "ANOVA for Selection Time")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/wiki/Statistics/images/Rplot.png?raw=true "ANOVA for Selection Time")
 
 
 
