@@ -12,9 +12,9 @@ In this project we are using Unpaired t-test for comparing activities between ke
 ##Unpaired t-test
 
 Unpaired t-test is used to compare two unpaired groups with normal distribution-
-In Unpaired t-test we simply compare the two groups and build a model for each group and see if there is a difference. One assumption is made while using unpaired t-test about the homogeneity of variences, i.e., the variances of the population of two groups are equal.
+In Unpaired t-test we simply compare the two groups and build a model for each group and see if there is a difference. One assumption is made while using unpaired t-test about the homogeneity of variances, i.e., the variances of the population of two groups are equal.
 
-
+```
 data = dataFrame[,c( 
   "Subject"
   ,"Condition"
@@ -26,38 +26,79 @@ data = dataFrame[,c(
   ,"IV1"
   ,"IV2"
 )]
+```
 
 Above is a dataframe which contains experimental readings stored in a .csv file each column in the data is as follows:
 * Subject - Participants
 * Condition- 1. Keyboard-mouse
              2. Hapring-pupil eye
              3. Leap-pupil eye
-DV1-Dependent Variable1-Selection Time
+* DV1-Dependent Variable1-Selection Time
+* DV2-Dependent Variable2-Error Rate
+* DV3-Dependent Variable3-Orientation Time
+* EXP1-Calibration Data
+* IV1- Independent Variable1-Bubble Size
+* IV2- Independent Variable2-Graph Size
 
-
-
+```
 t.test(data[data["Condition"]==1,4], data[data["Condition"]==2,4], var.equal = F )
+```
+This is a Welch two sample t-test, this t-test can accommodate the unequal variances.
+This t-test calculates the means of the selection time of Keyboard-mouse and Hapring-pupil eye.
+
+````
+Welch Two Sample t-test
+
+data:  data[data["Condition"] == 1, 4] and data[data["Condition"] == 2, 4]
+t = -1.0149, df = 65.479, p-value = 0.3139
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.9949940  0.3244058
+sample estimates:
+mean of x mean of y 
+ 2.782353  3.117647 
+````
+If the means are significantly different, we can say that the variable being manipulated, and the Independent Variable (IV), has an effect on the Dependent Variable (DV).
 
 
-########################################################################################################################
-## Analysis of Variance (ANOVA)
+*Independent Variables-An independent variable, is also called an experimental variable, that is being manipulated in an experiment in order to observe the effect on a dependent variable, sometimes called an outcome variable.
+The independent variables considered in our experiment are Bubble Size and Graph Size.
 
-Analysis of Variance (ANOVA) is one statistical test commonly used in HCI research.ANOVA is a method to compare multiple linear models. Test the difference in means among more than two groups. when you want to compare user performance of three interaction techniques, ANOVA is one of the methods used.
+* Dependent Variables-The dependent variable is simply that, a variable that is dependent on an independent variables. 
+The dependent variables considered in our experiment are Selection Time, Error Rate and Orientation Time.
 
-Assumptions made for ANOVA test are:
-1. Normality
-2. Homogenity of Variances
-3. Data type
+#######################################################################################################################
+##Analysis of Variance (ANOVA)
 
-Group <- c("A","A","A","A","A","A","A","A","B","B","B","B","B","B","B","B","C","C","C","C","C","C","C","C")
-Value <- c(1,2,4,1,1,2,2,3,3,4,4,2,3,4,4,3,4,5,3,5,5,3,4,6)
-Participant <- c("1","2","3","4","5","6","7","8","1","2","3","4","5","6","7","8","1","2","3","4","5","6","7","8")
-data <- data.frame(Participant, Group, Value)
-matrix <- with(data, cbind(Value[Group=="A"], Value[Group=="B"], Value[Group=="C"]))
-model <- lm(matrix ~ 1)
-design <- factor(c("A", "B", "C"))
-library(car)
-options(contrasts=c("contr.sum", "contr.poly"))
-aov <- Anova(model, idata=data.frame(design), idesign=~design, type="III")
-summary(aov, multivariate=F)summary(aov, multivariate=F)
+Analysis of Variance (ANOVA) is one statistical test commonly used in HCI research .ANOVA is a method to compare multiple linear models. Test the difference in means among more than two groups. when we want to compare user performance of three interaction techniques. 
+
+````
+data = dataFrame[,c( 
+  "Subject"
+  ,"Condition"
+  ,"Trial"
+  ,"DV1"
+  ,"DV2"
+  ,"DV3"
+  ,"EXP1"
+  ,"IV1"
+  ,"IV2"
+)]
+````
+````
+aov1 <- aov(DV1 ~ Condition, data)
+summary(aov1)
+plot1<-boxplot(DV1 ~ Condition, data, main="Selection Time", 
+               xlab="Condition", ylab="DV1")
+````
+
+````
+ Df Sum Sq Mean Sq F value Pr(>F)
+Condition     1   0.53  0.5294   0.293   0.59
+Residuals   100 180.84  1.8084 
+````
+
+ A 1-Way ANOVA can help us find out if the means for each group / condition are significantly different from one another or if they are relatively the same. If the means are significantly different, we can say that the Independent Variable (IV), has an effect on the Dependent Variable (DV). 
+
+
 
