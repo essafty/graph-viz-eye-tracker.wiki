@@ -3,7 +3,7 @@
 The t-test is a standard statistical test to compare the means of two groups.
 There are three types of t-test:
 
-1. One Sample t-test:-Comparing one group to a hypothetical value.\p
+1. One Sample t-test:-Comparing one group to a hypothetical value.
 2. Unpaired t-test:-Comparing two unpaired groups.
 3. Paired t-test:-Comparing two paired groups.
 
