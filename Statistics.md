@@ -1,45 +1,39 @@
-##Two sample Paired t -test
+##t -test
 
-Paired t-test is used to compare two paired groups which have normal distribution.
-In paired t-test we will look at the differences between the two groups and then use one-sample t-test.
-Paired t-test is used when each participant contributed to a data point for each of the two groups.
-```
-value<-c(1,1,2,3,1,3,2,4,1,2,6,5,1,3,5,1,2,3,4,4)
-group<-c(0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1)
-data<-data.frame(group, value)
-t.test(data[data["group"]==0,2], data[data["group"]==1,2], paired=T)
-```
-Solution: 	Paired t-test
+t-test is a standard statistical test to compare the means of two groups.
+There are  types of t-test:
+1. One Sample t-test:-Comparing one group to a hypothetical value.
+2. Unpaired t-test:-Comparing two unpaired groups.
+3. Paired t-test:-Comparing two paired groups.
 
-data:  data[data["group"] == 0, 2] and data[data["group"] == 1, 2]
-t = -1.7685, df = 9, p-value = 0.1108
-alternative hypothesis: true difference in means is not equal to 0
-95 percent confidence interval:
- -3.1907752  0.3907752
-sample estimates:
-mean of the differences 
-                   -1.4 
-######################################################################################################################
-##Unpaired t-test
+In this project we are using Unpaired t-test for comparing activities between keyboard-mouse and haptic-pupil eye.
+
+#Unpaired t-test
 
 Unpaired t-test is used to compare two unpaired groups with normal distribution-
 In Unpaired t-test we simply compare the two groups and build a model for each group and see if there is a difference. One assumption is made while using unpaired t-test about the homogeneity of variences, i.e., the variances of the population of two groups are equal.
 
-value<-c(1,1,2,3,1,3,2,4,1,2,6,5,1,3,5,1,2,3,4,4)
-group<-c(0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1)
-data<-data.frame(group, value)
-t.test(data[data["group"]==0,2], data[data["group"]==1,2], var.equal=F)
 
-Solution:	Welch Two Sample t-test
+data = dataFrame[,c( 
+  "Subject"
+  ,"Condition"
+  ,"Trial"
+  ,"DV1"
+  ,"DV2"
+  ,"DV3"
+  ,"EXP1"
+  ,"IV1"
+  ,"IV2"
+)]
 
-data:  data[data["group"] == 0, 2] and data[data["group"] == 1, 2]
-t = -2.2014, df = 14.963, p-value = 0.04382
-alternative hypothesis: true difference in means is not equal to 0
-95 percent confidence interval:
- -2.75581022 -0.04418978
-sample estimates:
-mean of x mean of y 
-      2.0       3.4 
+Above is a dataframe which contains experimental readings  sotred in a .csv file each column in the data is as follows:
+Suject - Participants
+Condition- 1. Keyboard-mouse
+           2. Hapring-
+
+
+t.test(data[data["Condition"]==1,4], data[data["Condition"]==2,4], var.equal = F )
+
 
 ########################################################################################################################
 ## Analysis of Variance (ANOVA)
