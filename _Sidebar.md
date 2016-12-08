@@ -17,5 +17,3 @@
 * [[The “Bubble” Technique]]
 * [[HapRing: A Wearable Haptic Device for 3D Interaction]]
 * [[Quaternions]]
-* [[Parametric Tests]]
-* [[ggplots]] 
