@@ -13,3 +13,13 @@ There was a significant (not a significant) difference in the scores for IV leve
 3. Report the results in words that people can understand
 
 Example: The result suggests that bubble size and graph size affects the selection time of the graph.
+
+Null Hypothesis:Keyboard/mouse/monoscopic
+                Eyetracter/vibrotactile device/stereoscopic
+
+The performance in terms of selection time will be same for both.
+
+Stereoscopic device will helped the participants to 
+
+
+Subjective question:
