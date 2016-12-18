@@ -14,12 +14,18 @@ There was a significant (not a significant) difference in the scores for IV leve
 
 Example: The result suggests that bubble size and graph size affects the selection time of the graph.
 
+******************************************************************************************************************
+
 Null Hypothesis:Keyboard/mouse/monoscopic
                 Eyetracter/vibrotactile device/stereoscopic
 
 The performance in terms of selection time will be same for both.
 
-Stereoscopic device will helped the participants to 
+*********************************************************************************************************************
 
+**Subjective questions:**
+After using keyboard-mouse-monoscopic and vibrotactile device-eyetracker-stereoscopic , the participants were asked to answer different questions regarding their ease of selection of nodes.
 
-Subjective question:
+1. How fast were you able to select the point to place the bubble with mouse/eyetracker.
+2. How fast were you able to select the nodes within the bubble for a given size of the bubble using keyboard/ vibrotactile device.
+3. How easy  was it for the orientation of the graph using keyboard/vibrotactile device.
