@@ -126,4 +126,18 @@ This is provided by pirate plots.The pirate plot goes beyond existing plots by c
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot02.png?raw=true "ANOVA for Selection Time")
 
 From the above, pirate plot, we can see the mean and the standard deviation for each condition.
+##########################################################################################################################
+##Shapiro-Wilk test
+
+Tests the hypothesis that the underlying population of a sample is normally distributed.
+
+````
+shapiro.test(as.numeric(STData$DV1))
+````
+````
+Shapiro-Wilk normality test
+
+data:  as.numeric(STData$DV1)
+W = 0.95164, p-value = 0.0009306
+````
 
