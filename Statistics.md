@@ -140,4 +140,26 @@ Shapiro-Wilk normality test
 data:  as.numeric(STData$DV1)
 W = 0.95164, p-value = 0.0009306
 ````
+````
+shapiro.test(as.numeric(STData$DV2))
+````
+
+````
+Shapiro-Wilk normality test
+
+data:  as.numeric(STData$DV2)
+W = 0.58385, p-value = 1.495e-15
+````
+
+````
+shapiro.test(as.numeric(STData$DV3))
+````
+
+````
+Shapiro-Wilk normality test
+
+data:  as.numeric(STData$DV3)
+W = 0.94507, p-value = 0.0003442
+````
+
 
