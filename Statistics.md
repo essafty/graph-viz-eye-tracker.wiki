@@ -41,7 +41,15 @@ Above is a dataframe which contains experimental readings stored in a .csv file 
 
 Implementation of the logging in the project is as follows:
  * A line in our csv contains: participantId,condition,timeSinceStartup,correctNodeHit,keypressed,calibrationData,bubbleSize,numberNodes,targetNode,currentSelectedNode
+* so for example:
+* 1,EYE,11.02794,,,noCalibrationDataSet,10,150,77,77
+* 1,EYE,11.04842,TRUE,Enter,noCalibrationDataSet,10,150,77,77
+* 1,EYE,11.07228,,,noCalibrationDataSet,10,150,43,77
 
+In the statistic script we need to calculate DV1, DV2 and DV3 from raw data.
+* DV1 = difference in timeSinceStartup between first line of trial and line containing TRUE for correctNodeHit
+* DV2 = count of FALSE in correctNodeHit
+* DV3 = Sum of all lines containing a navigation key (one Line is equivalent to 1/60s)
 ```
 t.test(data[data["Condition"]==1,4], data[data["Condition"]==2,4], var.equal = F )
 ```
