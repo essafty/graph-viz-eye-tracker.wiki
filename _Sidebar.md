@@ -1,5 +1,5 @@
 # Experiment
-* [[Experient Manual]]
+* [[Experiment Manual]]
 
 # Project Management
 * [[Home]]
