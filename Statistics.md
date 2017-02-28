@@ -32,13 +32,15 @@ Above is a dataframe which contains experimental readings stored in a .csv file 
 * Subject - Participants
 * Condition- 1. Keyboard-mouse
              2. Hapring-pupil eye
-             3. Leap-pupil eye
 * DV1-Dependent Variable1-Selection Time
 * DV2-Dependent Variable2-Error Rate
 * DV3-Dependent Variable3-Orientation Time
 * EXP1-Calibration Data
 * IV1- Independent Variable1-Bubble Size
 * IV2- Independent Variable2-Graph Size
+
+Implementation of the logging in the project is as follows:
+ * A line in our csv contains: participantId,condition,timeSinceStartup,correctNodeHit,keypressed,calibrationData,bubbleSize,numberNodes,targetNode,currentSelectedNode
 
 ```
 t.test(data[data["Condition"]==1,4], data[data["Condition"]==2,4], var.equal = F )
