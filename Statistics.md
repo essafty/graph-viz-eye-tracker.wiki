@@ -49,7 +49,7 @@ Implementation of the logging in the project is as follows:
 In the statistic script we need to calculate DV1, DV2 and DV3 from raw data.
 * DV1 = difference in timeSinceStartup between first line of trial and line containing TRUE for correctNodeHit
 * DV2 = count of FALSE in correctNodeHit
-* DV3 = Sum of all lines containing a [[Function Keys]](navigation key) (one Line is equivalent to 1/60s)
+* DV3 = Sum of all lines containing a navigation key (one Line is equivalent to 1/60s). See [[Function Keys]]
 ```
 t.test(data[data["Condition"]==1,4], data[data["Condition"]==2,4], var.equal = F )
 ```
