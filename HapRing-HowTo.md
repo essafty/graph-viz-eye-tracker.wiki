@@ -12,4 +12,7 @@
 
 # Troubleshooting
 *No IMU Logging:* Focus the Bluetooth Server Console and Press `O`.
+
 *IMU logging is always 0:* Restart the device
+
+* No logging at all:* Ensure the ring is _connected_, not _paired_ (dis- and reconnect)
