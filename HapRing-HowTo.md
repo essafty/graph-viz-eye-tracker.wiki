@@ -10,9 +10,22 @@
   * press the fingertip and ensure its logged
   * press the joystick and ensure its logged
 
+# Calibration
+...
+
 # Troubleshooting
 *No IMU Logging:* Focus the Bluetooth Server Console and Press `O`.
 
 *IMU logging is always 0:* Restart the device
 
 *No logging at all:* Ensure the ring is **connected**, not _paired_ (dis- and reconnect)
+
+
+# Functions
+The haptic ring is used together with the EyeTracker replacing the mouse.
+
+*Lower Button (A)*: Holding the lower button enables rotation of the graph
+
+*Upper Button (B)*: Holding the upper button will zoom to the current bubble
+
+*Preassure Sensor (Fingertip)*: Used to 'log in' the selected node; needs to be pressed for ~4 sec
