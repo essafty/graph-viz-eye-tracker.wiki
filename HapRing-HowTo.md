@@ -15,4 +15,4 @@
 
 *IMU logging is always 0:* Restart the device
 
-* No logging at all:* Ensure the ring is _connected_, not _paired_ (dis- and reconnect)
+*No logging at all:* Ensure the ring is **connected**, not _paired_ (dis- and reconnect)
