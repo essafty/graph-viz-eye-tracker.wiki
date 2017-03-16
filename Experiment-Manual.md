@@ -1,17 +1,31 @@
-# Setup
-
 * We use the iSpace and the Computer `Trinidad`
+* You need to have the hapring, keyboard and mouse on the desk for the participant
+* Connect a 2nd keyboard for your own use
 
-# Pupil Labs Calibration
-* Start PupilLabs
-* Start the screen marker calibration. Restart if the result is not good enough (the red dot has to be roughly where the participant looks). *Has to be done for every participant*
-* Start the surface tracker plugin and add the surface. *Has to be done once*.
+# Participant preparation
+  1. Say hello to the participant
+  2. Let him fill out the sheet about his person
+  3. Ask if he needs VP-hours and hand over the sheet for that
 
-# Application
-* start the Python Calibration Script (open cmd in the same folder where the script is and start `python calib3d`). The script now waits until it gets input from Unity
-* Start the application
-* Skip the introduction state
-* Activate the markers by pressing `F10`
-* Start the first calibration layer by pressing `Numpad 8`
-* Start the layer by pressing `Numpad 5`
-* Repeat until done
+## Eyetracker preparation
+
+  4. Put the eyetracker on the head of the participant
+  5. Start the pupil labs software
+  6. Open the eye cameras (on the right side select eye1/eye2)
+  7. Try to adjust the eye cameras (put them as much on the bottom and on the side as possible)
+  8. Let the participant look in the extremes and check if the eye cameras can stil track the pupils
+  9. Ask the participant to put his head on the chin rest
+ 10. Ask the participant if the cameras occlude parts of the screen (reposition head and eye cameras) 
+ 11. Start our Unity App
+ 12. Start the surface tracker plugin and add the surface (remove it first)
+ 13. Start the Python Calibration Script (open cmd in the same folder where the script is and start `python calib3d`). The script now waits until it gets input from Unity
+ 14. Make sure the participant has Mouse and Keyboard
+ 15. Put the Hapring near the participant
+ 16. Let the participant click on the button in the unity app
+ 17. If Unity tells him to wait for the calibration, start the calibration of the eyetracker by switching the focus to the pupil labs software and press c
+ 18. Restart if the result is not good enough (the red dot has to be roughly where the participant looks). 
+ 19. Switch the focus back to Unity and press the "end" key
+ 20. If the app demands the custom calibration, let the participant do it. Ask the participant if he needs a short break after one layer is done. Press "5" after some time.
+ 21. Help the participant in the training phase if he has a problem with the task. But * !dont explain the best way! * (in your opionion) to do the selection, this would bias the results too much. 
+ 22. If the app demans the calibration in a later phase, go back to 17
+ 23. After the App terminated say thanks and give him a cookie
