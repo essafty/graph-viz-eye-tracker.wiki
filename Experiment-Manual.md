@@ -2,7 +2,7 @@
 * You need to have the hapring, keyboard and mouse on the desk for the participant
 * Connect a 2nd keyboard for your own use
 
-# Participant preparation
+## Participant preparation
   1. Say hello to the participant
   2. Let him fill out the sheet about his person
   3. Ask if he needs VP-hours and hand over the sheet for that
@@ -19,6 +19,9 @@
  11. Start our Unity App
  12. Start the surface tracker plugin and add the surface (remove it first)
  13. Start the Python Calibration Script (open cmd in the same folder where the script is and start `python calib3d`). The script now waits until it gets input from Unity
+
+## The Experiment
+
  14. Make sure the participant has Mouse and Keyboard
  15. Put the Hapring near the participant
  16. Let the participant click on the button in the unity app
