@@ -22,6 +22,10 @@
 
     - Make sure `Resolution` is 640x480 and `Frame rate` is 90.
 
+## HapRing preparation
+
+See [[HapRing-HowTo]]
+
 ## Participant preparation
   1. Say hello to the participant
   2. Let him fill out the sheet about his person
