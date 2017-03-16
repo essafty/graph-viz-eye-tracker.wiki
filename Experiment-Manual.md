@@ -4,18 +4,23 @@
 
 ## Eyetracker preparation
 1) World Window:
-  a) `detection and mapping mode` = 3D
-  b) Both eyes windows should be activated
-  c) `Surface Tracker` plugin is activated with a detected surface by name of "Surface 0"
-    - Make sure only 1 surface exists (named Surface 0)
-  d) Under `Surface Tracker` tab, `3D localization` is turned on.
-  e) Under `Calibration` controls. `calibration Marker size` is set to 1.40
-  f) Make sure `Pupil Remote` plugin is activated
-  g) Under `Capture Source` tab: Make sure `resolution` is set to 1280x720 and `Frame rate` to 60. <-- important
+    - `detection and mapping mode` = 3D
 
+    - Both eyes windows should be activated
+
+    - `Surface Tracker` plugin is activated with a detected surface by name of "Surface 0"
+    - Make sure only 1 surface exists (named Surface 0)
+    - Under `Surface Tracker` tab, `3D localization` is turned on.
+
+    - Under `Calibration` controls. `calibration Marker size` is set to 1.40
+
+    - Make sure `Pupil Remote` plugin is activated
+
+    - Under `Capture Source` tab: Make sure `resolution` is set to 1280x720 and `Frame rate` to 60. <-- important
 2) Eye:
-    a) Make sure `Mode` is set to `Algorithm`
-    b) Make sure `Resolution` is 640x480 and `Frame rate` is 90.
+    - Make sure `Mode` is set to `Algorithm`
+
+    - Make sure `Resolution` is 640x480 and `Frame rate` is 90.
 
 ## Participant preparation
   1. Say hello to the participant
