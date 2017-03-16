@@ -1,6 +1,7 @@
 * We use the iSpace and the Computer `Trinidad`
 * You need to have the hapring, keyboard and mouse on the desk for the participant
 * Connect a 2nd keyboard for your own use
+* Connect a 2nd monitor for the eye tracking controls
 
 ## Eyetracker preparation
 1) World Window:
