@@ -5,13 +5,13 @@
 
 ## Eyetracker preparation
 1) World Window:
-    - `detection and mapping mode` = 3D
+    - `detection and mapping mode` = 2D
 
     - Both eyes windows should be activated
 
     - `Surface Tracker` plugin is activated with a detected surface by name of "Surface 0"
     - Make sure only 1 surface exists (named Surface 0)
-    - Under `Surface Tracker` tab, `3D localization` is turned on.
+    - Under `Surface Tracker` tab, `2D localization` is turned on.
 
     - Under `Calibration` controls. `calibration Marker size` is set to 1.40
 
