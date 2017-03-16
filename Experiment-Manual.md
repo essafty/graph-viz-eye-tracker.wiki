@@ -59,3 +59,8 @@ See [[HapRing-HowTo]]
  21. Help the participant in the training phase if he has a problem with the task. But * !dont explain the best way! * (in your opionion) to do the selection, this would bias the results too much. 
  22. If the app demans the calibration in a later phase, go back to 17
  23. After the App terminated say thanks and give him a cookie
+
+# Possible problems:
+
+* Problems with Hapring are described in [[HapRing-HowTo]]
+* If the user can't select anything with the eye tracker, make sure (on the control monitor) that the surface is detected (markers are blue & there is a red rectangle)
