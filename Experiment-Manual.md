@@ -2,20 +2,38 @@
 * You need to have the hapring, keyboard and mouse on the desk for the participant
 * Connect a 2nd keyboard for your own use
 
+## Eyetracker preparation
+1) World Window:
+  a) `detection and mapping mode` = 3D
+  b) Both eyes windows should be activated
+  c) `Surface Tracker` plugin is activated with a detected surface by name of "Surface 0"
+    - Make sure only 1 surface exists (named Surface 0)
+  d) Under `Surface Tracker` tab, `3D localization` is turned on.
+  e) Under `Calibration` controls. `calibration Marker size` is set to 1.40
+  f) Make sure `Pupil Remote` plugin is activated
+  g) Under `Capture Source` tab: Make sure `resolution` is set to 1280x720 and `Frame rate` to 60. <-- important
+
+2) Eye:
+    a) Make sure `Mode` is set to `Algorithm`
+    b) Make sure `Resolution` is 640x480 and `Frame rate` is 90.
+
 ## Participant preparation
   1. Say hello to the participant
   2. Let him fill out the sheet about his person
   3. Ask if he needs VP-hours and hand over the sheet for that
 
-## Eyetracker preparation
+## Eyetracker preparation per participant
 
   4. Put the eyetracker on the head of the participant
   5. Start the pupil labs software
   6. Open the eye cameras (on the right side select eye1/eye2)
   7. Try to adjust the eye cameras (put them as much on the bottom and on the side as possible)
-  8. Let the participant look in the extremes and check if the eye cameras can stil track the pupils
+  8. Let the participant look in the extremes and check if the eye cameras can still track the pupils
+    - Under `pupil detection 2D` tab: 
+      - Increase/Decrease the pupil Min and Max such that the green circle doesn't leave the boundaries in the visualization 
+      - Increase/Decrease the pupil intensity range such that the blue area on screen only covers the pupil (and perhaps the reflections)  
   9. Ask the participant to put his head on the chin rest
- 10. Ask the participant if the cameras occlude parts of the screen (reposition head and eye cameras) 
+ 10. Ask the participant if the cameras occlude parts of the screen (re-position head and eye cameras) 
  11. Start our Unity App
  12. Start the surface tracker plugin and add the surface (remove it first)
  13. Start the Python Calibration Script (open cmd in the same folder where the script is and start `python calib3d`). The script now waits until it gets input from Unity
