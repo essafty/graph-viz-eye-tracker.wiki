@@ -11,7 +11,6 @@
 
     - `Surface Tracker` plugin is activated with a detected surface by name of "Surface 0"
     - Make sure only 1 surface exists (named Surface 0)
-    - Under `Surface Tracker` tab, `2D localization` is turned on.
 
     - Under `Calibration` controls. `calibration Marker size` is set to 1.40
 
