@@ -24,3 +24,18 @@ data = dataFrame[,c(
    )]
 ```
 
+```R
+data <- na.omit(data)
+```
+```R
+data = data[
+    data$currentState=="Trial"
+    #&data$correctNodeHit=="TRUE"
+    &(data$keypressed=="Enter"|data$keypressed=="HAPRING_TIP")
+    ,]
+```
+```R
+data<-data[!(data$condition=="MOUSE" & data$keypressed=="HAPRING_TIP"),]
+data<-data[!(data$condition=="noCalibrationDataSet"),]
+```
+
