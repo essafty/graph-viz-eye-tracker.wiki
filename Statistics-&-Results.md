@@ -674,8 +674,29 @@ data = data[
 ```R
 data<-data[!(data$condition=="MOUSE" & data$keypressed=="HAPRING_TIP"),]
 data<-data[!(data$condition=="noCalibrationDataSet"),]
+```
+```R
 data <- data[c(-5)] # remove "keypressed" column
 head(data,18)
+  participantId       condition timeSinceStartup correctNodeHit bubbleSize currentState
+19141             1 WITHCUSTOMCALIB         432.1711           TRUE          5        Trial
+20050             1 WITHCUSTOMCALIB         452.8381           TRUE          5        Trial
+21217             1 WITHCUSTOMCALIB         479.6671           TRUE         10        Trial
+22068             1 WITHCUSTOMCALIB         498.6674           TRUE         10        Trial
+22394             1 WITHCUSTOMCALIB         506.4718           TRUE        7.5        Trial
+23041             1 WITHCUSTOMCALIB         521.3400           TRUE        7.5        Trial
+25923             1           MOUSE         581.7323           TRUE         10        Trial
+26309             1           MOUSE         590.8350           TRUE         10        Trial
+26591             1           MOUSE         597.6636           TRUE          5        Trial
+26828             1           MOUSE         603.3637           TRUE          5        Trial
+26966             1           MOUSE         606.7009           TRUE        7.5        Trial
+27074             1           MOUSE         609.3653           TRUE        7.5        Trial
+30974             1             EYE         692.7664           TRUE        7.5        Trial
+31943             1             EYE         714.2624           TRUE        7.5        Trial
+32910             1             EYE         736.6962           TRUE         10        Trial
+33265             1             EYE         744.2599           TRUE         10        Trial
+34003             1             EYE         760.6640           TRUE          5        Trial
+35068             1             EYE         784.3634           TRUE          5        Trial
 ```
 ```R
 participants = unique(data["participantId"])
