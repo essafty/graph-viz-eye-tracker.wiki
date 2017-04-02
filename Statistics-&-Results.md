@@ -1063,7 +1063,7 @@ print(summary(ExperimentClean))
 
 hist(ExperimentClean, breaks="FD")
  
-![alt text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png "Histogram of ExperimentClean")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot01.png?raw=true "ANOVA for Orientation Time")
 
 qqnorm(ExperimentClean)
 qqline(ExperimentClean)
