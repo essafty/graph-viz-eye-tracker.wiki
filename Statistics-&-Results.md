@@ -1051,14 +1051,14 @@ Outliers = unlist(Outliers)
 print(length(Outliers))
 [1] 21
 print(summary(Outliers))
-   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+   Min. First Qu.  Median    Mean Third Qu.    Max. 
   50.66   63.60   74.96   96.25  109.10  253.30 
 
 ExperimentClean = unlist(ExperimentClean)
 print(length(ExperimentClean))
 [1] 263
 print(summary(ExperimentClean))
- Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ Min. First Qu.  Median    Mean Third Qu.    Max. 
   0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
