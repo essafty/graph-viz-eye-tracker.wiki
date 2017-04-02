@@ -31,6 +31,7 @@ ncol(dataFrame)
 nrow(dataFrame)
 [1] 789677
 ```
+### 4. Displaying all the data
 ```R
 rows = nrow(dataFrame)
 head(dataFrame,15)
@@ -67,7 +68,7 @@ head(dataFrame,15)
 14         NA                  -1 Introduction             0             0     960     540
 15         NA                  -1 Introduction             0             0     960     540
 ```
-2. The data required is put in a dataframe, here we consider participantId, condition, timeSinceStartup, correctNodeHit, Keypressed, bubbleSize, currentState
+### 5.The data required is put in a dataframe, here we consider participantId, condition, timeSinceStartup, correctNodeHit, Keypressed, bubbleSize, currentState out of 15.
 
 ```R
 data = dataFrame[,c( 
