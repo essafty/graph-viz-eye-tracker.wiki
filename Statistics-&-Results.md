@@ -6,8 +6,7 @@ The csv files contains data by 16 participants.
 path = "C:/Savitha/HCI/Eye Tracker Data/"
 fileNames = list.files(path=paste(path,"data/", sep=""), pattern="*.csv", full.names=TRUE)
 fileNames
-```
-```
+
  [1] "C:/Savitha/HCI/Eye Tracker Data/data/1.csv"  "C:/Savitha/HCI/Eye Tracker Data/data/10.csv"
  [3] "C:/Savitha/HCI/Eye Tracker Data/data/11.csv" "C:/Savitha/HCI/Eye Tracker Data/data/12.csv"
  [5] "C:/Savitha/HCI/Eye Tracker Data/data/13.csv" "C:/Savitha/HCI/Eye Tracker Data/data/14.csv"
