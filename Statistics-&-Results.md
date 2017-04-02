@@ -1095,13 +1095,20 @@ data:  ExperimentClean
 D = 0.16923, p-value = 5.741e-07
 alternative hypothesis: two-sided
 ```
+```R
 ExperimentCorrected <- ExperimentClean
-
 ExperimentCorrected = log(ExperimentCorrected)
 ExperimentCorrected = ExperimentCorrected + abs(summary(ExperimentCorrected)[1])
 print(summary(ExperimentCorrected))
 
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+-0.000036  1.340000  2.356000  2.306000  3.264000  4.244000 
+```
+```R
 hist(ExperimentCorrected, breaks="FD")
+```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentedCorrected.png?raw=true "Histogram Of ExperimentedCorrected")
+```R
 qqnorm(ExperimentCorrected)
 qqline(ExperimentCorrected)
 shapiro.test(ExperimentCorrected)
