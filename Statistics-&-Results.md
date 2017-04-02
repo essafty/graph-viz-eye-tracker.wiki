@@ -373,8 +373,65 @@ plot3<-boxplot(CorrectedSelectionTime ~ Condition, cleanData, main="Corrected Se
 ```
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/CorrectedSelectionTime.png?raw=true "Corrected Selection Time")
 
+### Visualization
+````R
+install.packages(c('devtools','curl'))
+library(devtools)
+install.packages('BayesFactor', dependencies = TRUE)
+devtools::install_github('ndphillips/yarrr', build_vignettes = T)
+
+install_github("ndphillips/yarrr")
+library("yarrr")
+````
+### Pirate plots for Selection Time
+````R
+pirateplot(formula = SelectionTime ~ Condition, data = cleanData, main = "Selection Time"
+           ,theme = 2, # theme 2
+           pal = "google", # xmen palette
+           point.o = .4, # Add points
+           point.col = "black",
+           point.bg = "white",
+           point.pch = 21,
+           bean.f.o = .2, # Turn down bean filling
+           inf.f.o = .8, # Turn up inf filling
+           gl.col = "gray", # gridlines
+           gl.lwd = c(.5, 0)) # turn off minor grid lines)
+````
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/VizSelectionTime.png?raw=true "Visualisation Selection Time")
+
+### Pirate plots for Selection Error
+
+````R
+pirateplot(formula = SelectionError ~ Condition, data = cleanData, main = "Selection Error"
+           ,theme = 2, # theme 2
+           pal = "google", # xmen palette
+           point.o = .4, # Add points
+           point.col = "black",
+           point.bg = "white",
+           point.pch = 21,
+           bean.f.o = .2, # Turn down bean filling
+           inf.f.o = .8, # Turn up inf filling
+           gl.col = "gray", # gridlines
+           gl.lwd = c(.5, 0)) # turn off minor grid lines)
+````
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/VizSelectionError.png?raw=true "Visualization for Selection Error")
+### Pirate plots for Corrected Selection Time
 
 
+````R
+pirateplot(formula = CorrectedSelectionTime ~ Condition, data = cleanData, main = "Corrected Selection Time"
+           ,theme = 2, # theme 2
+           pal = "google", # xmen palette
+           point.o = .4, # Add points
+           point.col = "black",
+           point.bg = "white",
+           point.pch = 21,
+           bean.f.o = .2, # Turn down bean filling
+           inf.f.o = .8, # Turn up inf filling
+           gl.col = "gray", # gridlines
+           gl.lwd = c(.5, 0)) # turn off minor grid lines)
+````
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/VizCorrectedSelectionTime.png?raw=true "Visualisation for Corrected Selection Time")
 
 
 
