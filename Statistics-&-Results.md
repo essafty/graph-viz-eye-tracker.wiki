@@ -1081,8 +1081,20 @@ qqline(ExperimentClean)
 
 ```R
 shapiro.test(ExperimentClean)
-print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
 
+Shapiro-Wilk normality test
+data:  ExperimentClean
+W = 0.82893, p-value = 2.42e-16
+```
+```R
+
+print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
+One-sample Kolmogorov-Smirnov test
+
+data:  ExperimentClean
+D = 0.16923, p-value = 5.741e-07
+alternative hypothesis: two-sided
+```
 ExperimentCorrected <- ExperimentClean
 
 ExperimentCorrected = log(ExperimentCorrected)
