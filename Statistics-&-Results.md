@@ -998,18 +998,42 @@ threshold.factor = 1.5
 # Remove negative times...
 SelectionTime = subset(data, (SelectionTime > 0), SelectionTime)
 SelectionTime = unlist(SelectionTime)
+```
+```R
 print(length(SelectionTime))
+3135
 print(summary(SelectionTime))
-
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  0.698   2.836   8.206  17.970  21.500 253.300 
+```
+```R
 lowerq = quantile(SelectionTime)[2]
+   25% 
+2.8362
+```
+```R
 upperq = quantile(SelectionTime)[4]
-iqr = upperq - lowerq # IQR(ExperimentDiscrepancy) can be used as an alternative
-
+ 75% 
+21.496 
+```
+```R
+iqr = upperq - lowerq # InterQuartile Range(ExperimentDiscrepancy) can be used as an alternative
+   75% 
+18.6598 
+```
+```R
 threshold.upper = (iqr * threshold.factor) + upperq
 print(threshold.upper)
+   75% 
+18.6598 
+```
+```R
 threshold.lower = lowerq - (iqr * threshold.factor)
 print(threshold.lower)
-
+25% 
+-25.1535 
+```
+```R
 Outliers=list()
 ExperimentClean=list()
 for(t in unlist(SelectionTime))
@@ -1025,16 +1049,22 @@ for(t in unlist(SelectionTime))
 }
 Outliers = unlist(Outliers)
 print(length(Outliers))
+[1] 21
 print(summary(Outliers))
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  50.66   63.60   74.96   96.25  109.10  253.30 
 
 ExperimentClean = unlist(ExperimentClean)
 print(length(ExperimentClean))
+[1] 263
 print(summary(ExperimentClean))
-
-#boxplot(ExperimentClean)
-#identify(rep(1, length(ExperimentClean)), ExperimentClean, labels = seq_along(ExperimentClean))
+ Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
+Inline-style: 
+![alt text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Histogram%20of%20ExperimentClean.png" Histogram of ExperimentClean")
+
 qqnorm(ExperimentClean)
 qqline(ExperimentClean)
 shapiro.test(ExperimentClean)
