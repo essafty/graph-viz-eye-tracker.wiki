@@ -1067,10 +1067,14 @@ print(summary(ExperimentClean))
 ```R
 hist(ExperimentClean, breaks="FD")
 ```
-![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "fghfhgf")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "Histogram Of ExperimentClean")
  
 ```R
 qqnorm(ExperimentClean)
+```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot.png?raw=true "Normal Q-Q Plot")
+
+```R
 qqline(ExperimentClean)
 shapiro.test(ExperimentClean)
 print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
