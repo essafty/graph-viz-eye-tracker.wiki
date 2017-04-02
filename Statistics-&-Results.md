@@ -20,9 +20,43 @@ fileNames
 dataFrame = do.call("rbind", lapply(fileNames, function(x){read.csv(file=x, na.strings=c("", "NA"), header=TRUE, sep=",", dec=".", stringsAsFactors=FALSE)}))
 is.data.frame(dataFrame)
 ncol(dataFrame)
+[1] 15
 nrow(dataFrame)
+[1] 789677
 rows = nrow(dataFrame)
 head(dataFrame,15)
+ participantId condition timeSinceStartup correctNodeHit  keypressed      calibrationData bubbleSize numberNodes
+1              1      <NA>         3.825378           <NA> HAPRING_TIP noCalibrationDataSet       <NA>           0
+2              1      <NA>         7.018346           <NA> HAPRING_TIP noCalibrationDataSet       <NA>           0
+3              1      <NA>         7.033599           <NA>        <NA> noCalibrationDataSet       <NA>           0
+4              1      <NA>         7.034281           <NA>        <NA> noCalibrationDataSet       <NA>           0
+5              1      <NA>         7.036498           <NA>        <NA> noCalibrationDataSet       <NA>           0
+6              1      <NA>         7.045006           <NA>        <NA> noCalibrationDataSet       <NA>           0
+7              1      <NA>         7.075284           <NA>        <NA> noCalibrationDataSet       <NA>           0
+8              1      <NA>         7.078128           <NA>        <NA> noCalibrationDataSet       <NA>           0
+9              1      <NA>         7.108227           <NA>        <NA> noCalibrationDataSet       <NA>           0
+10             1      <NA>         7.110853           <NA>        <NA> noCalibrationDataSet       <NA>           0
+11             1      <NA>         7.141604           <NA>        <NA> noCalibrationDataSet       <NA>           0
+12             1      <NA>         7.144446           <NA>        <NA> noCalibrationDataSet       <NA>           0
+13             1      <NA>         7.174706           <NA>        <NA> noCalibrationDataSet       <NA>           0
+14             1      <NA>         7.177617           <NA>        <NA> noCalibrationDataSet       <NA>           0
+15             1      <NA>         7.208078           <NA>        <NA> noCalibrationDataSet       <NA>           0
+   targetNode currentSelectedNode currentState correctedEyeX correctedEyeY rawEyeX rawEyeY
+1          NA                  -1 Introduction             0             0     960     540
+2          NA                  -1 Introduction             0             0     960     540
+3          NA                  -1 Introduction             0             0     960     540
+4          NA                  -1 Introduction             0             0     960     540
+5          NA                  -1 Introduction             0             0     960     540
+6          NA                  -1 Introduction             0             0     960     540
+7          NA                  -1 Introduction             0             0     960     540
+8          NA                  -1 Introduction             0             0     960     540
+9          NA                  -1 Introduction             0             0     960     540
+10         NA                  -1 Introduction             0             0     960     540
+11         NA                  -1 Introduction             0             0     960     540
+12         NA                  -1 Introduction             0             0     960     540
+13         NA                  -1 Introduction             0             0     960     540
+14         NA                  -1 Introduction             0             0     960     540
+15         NA                  -1 Introduction             0             0     960     540
 ```
 2. The data required is put in a dataframe, here we consider
 
