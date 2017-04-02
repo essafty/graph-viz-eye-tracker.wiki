@@ -1110,7 +1110,14 @@ hist(ExperimentCorrected, breaks="FD")
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentedCorrected.png?raw=true "Histogram Of ExperimentedCorrected")
 ```R
 qqnorm(ExperimentCorrected)
+```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot2.png?raw=true "Normal Q-Q Plot for log Data")
+
+````R
 qqline(ExperimentCorrected)
+````
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot21.png?raw=true "Normal Q-Q Plot for log Data")
+````R
 shapiro.test(ExperimentCorrected)
 print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
 
