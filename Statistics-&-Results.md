@@ -105,6 +105,79 @@ data = data.frame(Subject, Condition, SelectionTime, SelectionError, BubbleSize)
 
 head(data, nrow(data))
 ```
+```R
+threshold.upper = 0;
+threshold.lower = 0;
+
+threshold.factor = 1.5
+
+# Remove negative times...
+SelectionTime = subset(data, (SelectionTime > 0), SelectionTime)
+SelectionTime = unlist(SelectionTime)
+print(length(SelectionTime))
+print(summary(SelectionTime))
+
+lowerq = quantile(SelectionTime)[2]
+upperq = quantile(SelectionTime)[4]
+iqr = upperq - lowerq # IQR(ExperimentDiscrepancy) can be used as an alternative
+
+threshold.upper = (iqr * threshold.factor) + upperq
+print(threshold.upper)
+threshold.lower = lowerq - (iqr * threshold.factor)
+print(threshold.lower)
+
+Outliers=list()
+ExperimentClean=list()
+for(t in unlist(SelectionTime))
+{
+    if(t > threshold.upper || t < threshold.lower)
+    {
+        Outliers=c(Outliers, as.numeric(t))
+    }
+    else
+    {
+        ExperimentClean=c(ExperimentClean, as.numeric(t))
+    }
+}
+Outliers = unlist(Outliers)
+print(length(Outliers))
+print(summary(Outliers))
+
+ExperimentClean = unlist(ExperimentClean)
+print(length(ExperimentClean))
+print(summary(ExperimentClean))
+
+#boxplot(ExperimentClean)
+#identify(rep(1, length(ExperimentClean)), ExperimentClean, labels = seq_along(ExperimentClean))
+
+hist(ExperimentClean, breaks="FD")
+qqnorm(ExperimentClean)
+qqline(ExperimentClean)
+shapiro.test(ExperimentClean)
+print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
+
+ExperimentCorrected <- ExperimentClean
+
+ExperimentCorrected = log(ExperimentCorrected)
+ExperimentCorrected = ExperimentCorrected + abs(summary(ExperimentCorrected)[1])
+print(summary(ExperimentCorrected))
+
+hist(ExperimentCorrected, breaks="FD")
+qqnorm(ExperimentCorrected)
+qqline(ExperimentCorrected)
+shapiro.test(ExperimentCorrected)
+print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
+
+#Remove wrong selection times from data frame
+data<-data[!(data$SelectionTime < 0),]
+#Remove outliers from data frame
+data<-data[!(data$SelectionTime > threshold.upper | data$SelectionTime < threshold.lower),]
+
+data$CorrectedSelectionTime <- ExperimentCorrected
+
+head(data, nrow(data))
+```
+
 
 
 
