@@ -1062,7 +1062,8 @@ print(summary(ExperimentClean))
   0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![png](ahmed_explore_viz_files/ahmed_explore_viz_5_0.png)
+
  
 
 qqnorm(ExperimentClean)
