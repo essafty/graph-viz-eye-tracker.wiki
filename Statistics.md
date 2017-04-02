@@ -170,6 +170,7 @@ Shapiro-Wilk normality test
 
 data:  as.numeric(STData$DV3)
 W = 0.94507, p-value = 0.0003442
+![alt text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png "Logo Title Text 1")
 ````
 
 
