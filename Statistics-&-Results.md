@@ -670,6 +670,7 @@ data = data[
 316782            16           MOUSE        206.95700           TRUE       Enter          5        Trial
  [ reached getOption("max.print") -- omitted 191 rows ]
 ```
+### 8. Removing wrong data
 ```R
 data<-data[!(data$condition=="MOUSE" & data$keypressed=="HAPRING_TIP"),]
 data<-data[!(data$condition=="noCalibrationDataSet"),]
