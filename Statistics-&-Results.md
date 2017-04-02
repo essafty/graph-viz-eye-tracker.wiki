@@ -21,10 +21,12 @@ dataFrame = do.call("rbind", lapply(fileNames, function(x){read.csv(file=x, na.s
 is.data.frame(dataFrame)
 [1] TRUE
 ```
+2.Total number of coloums from all the csv files
 ```R
 ncol(dataFrame)
 [1] 15
 ```
+3. total number of  rows combining all the participants
 ```R
 nrow(dataFrame)
 [1] 789677
