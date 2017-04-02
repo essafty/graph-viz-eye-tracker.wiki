@@ -698,17 +698,44 @@ head(data,18)
 34003             1             EYE         760.6640           TRUE          5        Trial
 35068             1             EYE         784.3634           TRUE          5        Trial
 ```
+### 9. Number of participants
 ```R
 participants = unique(data["participantId"])
 participants
+
+       participantId
+19141              1
+51110             10
+87274             11
+128738            12
+161289            13
+238714            14
+280784            15
+316566            16
+358351            17
+382792            18
+499899             3
+546366             4
+583703             6
+627703             7
+661334             8
+759349             9
 ```
+### 10. Conditions considered
 ```R
 conditions = unique(data["condition"])
 conditions
+            condition
+19141 WITHCUSTOMCALIB
+25923           MOUSE
+30974             EYE
 ```
+### 11. States considered
 ```R
 states = unique(data["currentState"])
 states
+      currentState
+19141        Trial
 ```
 ```R
 Subject=list()
