@@ -1048,22 +1048,25 @@ for(t in unlist(SelectionTime))
     }
 }
 Outliers = unlist(Outliers)
+```
+```R
 print(length(Outliers))
 [1] 21
 print(summary(Outliers))
    Min. First Qu.  Median    Mean Third Qu.    Max. 
   50.66   63.60   74.96   96.25  109.10  253.30 
-
+```
+```R
 ExperimentClean = unlist(ExperimentClean)
 print(length(ExperimentClean))
 [1] 263
 print(summary(ExperimentClean))
  Min. First Qu.  Median    Mean Third Qu.    Max. 
   0.698   2.666   7.367  11.790  18.270  48.630 
-
+```
+```R
 hist(ExperimentClean, breaks="FD")
 ```
-
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "fghfhgf")
  
 ```R
