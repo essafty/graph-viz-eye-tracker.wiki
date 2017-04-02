@@ -1397,13 +1397,16 @@ plot1<-boxplot(SelectionTime ~ Condition, cleanData, main="Selection Time",
                xlab="Condition", ylab="Selection Time")
 ```
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/SelectionTime.png?raw=true "Selection Time")
+
 ```R
 aov2 <- aov(SelectionError ~ Condition, cleanData)
 summary(aov2)
 plot2<-boxplot(SelectionError ~ Condition, cleanData, main="Selection Error", 
                xlab="Condition", ylab="Selection Error")
 ```
+
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/SelectionError.png?raw=true "Selection Error")
+
 ```R
 aov3 <- aov(CorrectedSelectionTime ~ Condition, cleanData)
 summary(aov3)
