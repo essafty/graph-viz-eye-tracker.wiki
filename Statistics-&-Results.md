@@ -674,11 +674,7 @@ data = data[
 ```R
 data<-data[!(data$condition=="MOUSE" & data$keypressed=="HAPRING_TIP"),]
 data<-data[!(data$condition=="noCalibrationDataSet"),]
-```
-```R
 data <- data[c(-5)] # remove "keypressed" column
-```
-```R
 head(data,18)
 ```
 ```R
