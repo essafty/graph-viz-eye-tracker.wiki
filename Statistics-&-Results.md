@@ -1062,10 +1062,11 @@ print(summary(ExperimentClean))
   0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
+```
 
-![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true)
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "fghfhgf")
  
-
+```R
 qqnorm(ExperimentClean)
 qqline(ExperimentClean)
 shapiro.test(ExperimentClean)
