@@ -1063,7 +1063,7 @@ print(summary(ExperimentClean))
 
 hist(ExperimentClean, breaks="FD")
 Inline-style: 
-![alt text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Histogram%20of%20ExperimentClean.png" Histogram of ExperimentClean")
+![alt text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png "Histogram of ExperimentClean")
 
 qqnorm(ExperimentClean)
 qqline(ExperimentClean)
