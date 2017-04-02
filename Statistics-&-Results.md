@@ -1,5 +1,7 @@
-Statistics and Results
+#Statistics and Results
 
+The csv files contains data by 16 participants.
+1. First we will load the csv file 
 ```R
 path = "C:/Savitha/HCI/Eye Tracker Data/"
 fileNames = list.files(path=paste(path,"data/", sep=""), pattern="*.csv", full.names=TRUE)
