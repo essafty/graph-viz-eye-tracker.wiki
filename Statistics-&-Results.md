@@ -1062,8 +1062,7 @@ print(summary(ExperimentClean))
   0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
-
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/Rplot01.png?raw=true "ANOVA for Orientation Time")
  
 
 qqnorm(ExperimentClean)
