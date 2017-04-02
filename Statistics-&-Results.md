@@ -1119,6 +1119,12 @@ qqline(ExperimentCorrected)
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot21.png?raw=true "Normal Q-Q Plot for log Data")
 ````R
 shapiro.test(ExperimentCorrected)
+Shapiro-Wilk normality test
+
+data:  ExperimentCorrected
+W = 0.96087, p-value = 1.473e-06
+````
+````R
 print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
 
 #Remove wrong selection times from data frame
