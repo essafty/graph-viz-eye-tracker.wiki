@@ -9,6 +9,18 @@ is.data.frame(dataFrame)
 ncol(dataFrame)
 nrow(dataFrame)
 rows = nrow(dataFrame)
-
 head(dataFrame,15)
 ```
+
+```R
+data = dataFrame[,c( 
+    "participantId"
+    ,"condition"
+    ,"timeSinceStartup"
+    ,"correctNodeHit"
+    ,"keypressed"
+    ,"bubbleSize"
+    ,"currentState"
+   )]
+```
+
