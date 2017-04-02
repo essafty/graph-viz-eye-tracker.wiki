@@ -29,6 +29,7 @@ ncol(dataFrame)
 nrow(dataFrame)
 [1] 789677
 ```
+```R
 rows = nrow(dataFrame)
 head(dataFrame,15)
  participantId condition timeSinceStartup correctNodeHit  keypressed      calibrationData bubbleSize numberNodes
@@ -64,7 +65,7 @@ head(dataFrame,15)
 14         NA                  -1 Introduction             0             0     960     540
 15         NA                  -1 Introduction             0             0     960     540
 ```
-2. The data required is put in a dataframe, here we consider
+2. The data required is put in a dataframe, here we consider participantId, condition, timeSinceStartup, correctNodeHit, Keypressed, bubbleSize, currentState
 
 ```R
 data = dataFrame[,c( 
