@@ -1,4 +1,4 @@
-Statistics and Result
+Statistics and Results
 
 ```R
 path = "C:/Savitha/HCI/Eye Tracker Data/"
@@ -38,4 +38,74 @@ data = data[
 data<-data[!(data$condition=="MOUSE" & data$keypressed=="HAPRING_TIP"),]
 data<-data[!(data$condition=="noCalibrationDataSet"),]
 ```
+```R
+data <- data[c(-5)] # remove "keypressed" column
+```
+```R
+head(data,18)
+```
+```R
+participants = unique(data["participantId"])
+participants
+```
+```R
+conditions = unique(data["condition"])
+conditions
+```
+```R
+states = unique(data["currentState"])
+states
+```
+```R
+Subject=list()
+Condition=list()
+SelectionTime=list()
+SelectionError=list()
+BubbleSize=list()
+
+lastTime=0;
+
+for(p in unlist(participants))
+{
+    for(c in unlist(conditions))
+    {
+        pcData = data[data$participantId==p&data$condition==c,]
+        
+        firstRow = TRUE
+        
+        for(i in 1:nrow(pcData))
+        {
+            row <- pcData[i,]
+            
+            if(firstRow==FALSE)
+            {
+                Subject=c(Subject, p)
+                Condition=c(Condition, c)
+                SelectionTime=c(SelectionTime, as.numeric(row["timeSinceStartup"])-lastTime)
+                if(row["correctNodeHit"] == TRUE)
+                    SelectionError=c(SelectionError, 0)
+                else
+                    SelectionError=c(SelectionError, 1)
+                BubbleSize=c(BubbleSize, row["bubbleSize"])
+            }
+            
+            lastTime = as.numeric(row["timeSinceStartup"])
+            firstRow = FALSE
+        }
+    }
+}
+
+Subject = unlist(Subject)
+Condition = unlist(Condition)
+SelectionTime = unlist(SelectionTime)
+SelectionError = unlist(SelectionError)
+BubbleSize = unlist(BubbleSize)
+
+data = data.frame(Subject, Condition, SelectionTime, SelectionError, BubbleSize)
+
+head(data, nrow(data))
+```
+
+
+
 
