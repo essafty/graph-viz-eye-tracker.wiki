@@ -19,10 +19,16 @@ fileNames
 ```R
 dataFrame = do.call("rbind", lapply(fileNames, function(x){read.csv(file=x, na.strings=c("", "NA"), header=TRUE, sep=",", dec=".", stringsAsFactors=FALSE)}))
 is.data.frame(dataFrame)
+[1] TRUE
+```
+```R
 ncol(dataFrame)
 [1] 15
+```
+```R
 nrow(dataFrame)
 [1] 789677
+```
 rows = nrow(dataFrame)
 head(dataFrame,15)
  participantId condition timeSinceStartup correctNodeHit  keypressed      calibrationData bubbleSize numberNodes
