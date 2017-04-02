@@ -1,6 +1,6 @@
 # Experiment
-* [[Experiment Manual]]
-* [[Statistics & Results]]
+* [[Statistics Playground]]
+* [[Final Statistics & Results]]
 # Project Management
 * [[Home]]
 * [[Important Links]]
