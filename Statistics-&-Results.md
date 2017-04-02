@@ -1003,7 +1003,7 @@ SelectionTime = unlist(SelectionTime)
 print(length(SelectionTime))
 3135
 print(summary(SelectionTime))
-   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+   Min. First Qu.  Median    Mean Third Qu.    Max. 
   0.698   2.836   8.206  17.970  21.500 253.300 
 ```
 ```R
@@ -1062,7 +1062,7 @@ print(summary(ExperimentClean))
   0.698   2.666   7.367  11.790  18.270  48.630 
 
 hist(ExperimentClean, breaks="FD")
-![png](ahmed_explore_viz_files/ahmed_explore_viz_5_0.png)
+![png](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png)
 
  
 
