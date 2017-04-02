@@ -1076,6 +1076,10 @@ qqnorm(ExperimentClean)
 
 ```R
 qqline(ExperimentClean)
+```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot1.png?raw=true "Normal Q-Q Plot")
+
+```R
 shapiro.test(ExperimentClean)
 print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
 
