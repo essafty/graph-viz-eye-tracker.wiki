@@ -68,7 +68,8 @@ head(dataFrame,15)
 14         NA                  -1 Introduction             0             0     960     540
 15         NA                  -1 Introduction             0             0     960     540
 ```
-### 5.The data required is put in a dataframe, here we consider participantId, condition, timeSinceStartup, correctNodeHit, Keypressed, bubbleSize, currentState out of 15.
+### 5. The data required is put in a dataframe, here we consider
+#### participantId, condition, timeSinceStartup, correctNodeHit, Keypressed, bubbleSize, currentState out of 15.
 
 ```R
 data = dataFrame[,c( 
