@@ -1063,7 +1063,7 @@ print(summary(ExperimentClean))
 
 hist(ExperimentClean, breaks="FD")
 
-![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png)
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true)
  
 
 qqnorm(ExperimentClean)
