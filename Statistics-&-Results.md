@@ -1139,8 +1139,176 @@ data<-data[!(data$SelectionTime < 0),]
 data<-data[!(data$SelectionTime > threshold.upper | data$SelectionTime < threshold.lower),]
 
 data$CorrectedSelectionTime <- ExperimentCorrected
-
 head(data, nrow(data))
+
+    Subject       Condition SelectionTime SelectionError BubbleSize CorrectedSelectionTime
+1         1 WITHCUSTOMCALIB      31.75940              0          5           3.817689e+00
+3         1 WITHCUSTOMCALIB      20.66700              0          5           3.388038e+00
+4         1 WITHCUSTOMCALIB      26.82900              0         10           3.648983e+00
+5         1 WITHCUSTOMCALIB      19.00030              0         10           3.303955e+00
+6         1 WITHCUSTOMCALIB       7.80440              0        7.5           2.414188e+00
+7         1 WITHCUSTOMCALIB      14.86820              0        7.5           3.058725e+00
+8         1           MOUSE       9.79470              0         10           2.641341e+00
+9         1           MOUSE      10.93190              0         10           2.751185e+00
+10        1           MOUSE       9.10270              0         10           2.568071e+00
+11        1           MOUSE       6.82860              0          5           2.280620e+00
+12        1           MOUSE       5.70010              0          5           2.099984e+00
+13        1           MOUSE       3.33720              0        7.5           1.564632e+00
+14        1           MOUSE       2.66440              0        7.5           1.339479e+00
+15        1             EYE      15.29900              0        7.5           3.087287e+00
+16        1             EYE      32.83730              0        7.5           3.851065e+00
+17        1             EYE      21.49600              0        7.5           3.427367e+00
+18        1             EYE      22.43380              0         10           3.470069e+00
+19        1             EYE       7.56370              0         10           2.382860e+00
+20        1             EYE      16.40410              0          5           3.157031e+00
+21        1             EYE      23.69940              0          5           3.524950e+00
+22       10 WITHCUSTOMCALIB      34.86580              1        7.5           3.911006e+00
+23       10 WITHCUSTOMCALIB       5.19880              0        7.5           2.007928e+00
+24       10 WITHCUSTOMCALIB      16.13800              0        7.5           3.140677e+00
+25       10 WITHCUSTOMCALIB      13.59600              0        7.5           2.969276e+00
+26       10 WITHCUSTOMCALIB      25.73500              0         10           3.607352e+00
+27       10 WITHCUSTOMCALIB       3.70150              0         10           1.668238e+00
+28       10 WITHCUSTOMCALIB      15.19990              0          5           3.080789e+00
+29       10 WITHCUSTOMCALIB       3.36670              0          5           1.573433e+00
+30       10           MOUSE      12.43080              0          5           2.879677e+00
+31       10           MOUSE      12.30050              0          5           2.869140e+00
+32       10           MOUSE      10.36480              0          5           2.697915e+00
+33       10           MOUSE       7.80320              0        7.5           2.414034e+00
+34       10           MOUSE       7.96980              0        7.5           2.435159e+00
+35       10           MOUSE       3.02900              0         10           1.467733e+00
+36       10           MOUSE       2.46490              0         10           1.261651e+00
+37       10             EYE       2.73500              1         10           1.365631e+00
+40       10             EYE      14.86360              0         10           3.058415e+00
+42       10             EYE       6.00150              0        7.5           2.151509e+00
+43       10             EYE      16.19820              0          5           3.144400e+00
+44       10             EYE      19.80150              0          5           3.345258e+00
+45       11 WITHCUSTOMCALIB      27.46050              0        7.5           3.672249e+00
+46       11 WITHCUSTOMCALIB      26.60040              0        7.5           3.640426e+00
+47       11 WITHCUSTOMCALIB      25.16870              0        7.5           3.585101e+00
+48       11 WITHCUSTOMCALIB      17.19710              0         10           3.204241e+00
+49       11 WITHCUSTOMCALIB      16.69860              1         10           3.174825e+00
+50       11 WITHCUSTOMCALIB       3.73990              0         10           1.678559e+00
+51       11 WITHCUSTOMCALIB      13.86270              0          5           2.988702e+00
+52       11 WITHCUSTOMCALIB      31.73080              0          5           3.816788e+00
+53       11           MOUSE       4.19780              0          5           1.794061e+00
+54       11           MOUSE      13.97120              0          5           2.996498e+00
+55       11           MOUSE       1.96690              0          5           1.035959e+00
+56       11           MOUSE       2.13320              0         10           1.117123e+00
+57       11           MOUSE       1.79930              0         10           9.468977e-01
+58       11           MOUSE       8.99870              0        7.5           2.556580e+00
+59       11           MOUSE       2.06710              0        7.5           1.085647e+00
+60       11             EYE       2.23330              1          5           1.162980e+00
+62       11             EYE      35.83730              0          5           3.938489e+00
+63       11             EYE       7.22880              1          5           2.337573e+00
+64       11             EYE       1.76920              1          5           9.300275e-01
+65       11             EYE       1.63240              1          5           8.495513e-01
+66       11             EYE       0.86840              1          5           2.183972e-01
+67       11             EYE       0.79820              1          5           1.341039e-01
+68       11             EYE       1.62960              1          5           8.478346e-01
+69       11             EYE      18.80070              0          5           3.293394e+00
+70       11             EYE       4.50570              0        7.5           1.864843e+00
+71       11             EYE      13.76320              0        7.5           2.981498e+00
+72       11             EYE      42.33150              1         10           4.105031e+00
+73       11             EYE       8.16790              0         10           2.459712e+00
+74       11             EYE      26.63080              1         10           3.641568e+00
+75       11             EYE       3.93320              0         10           1.728953e+00
+76       12 WITHCUSTOMCALIB       5.86650              0          5           2.128758e+00
+78       12 WITHCUSTOMCALIB       2.13560              0          5           1.118248e+00
+79       12 WITHCUSTOMCALIB      28.26200              0          5           3.701018e+00
+80       12 WITHCUSTOMCALIB      18.83410              0         10           3.295169e+00
+81       12 WITHCUSTOMCALIB      26.60140              0         10           3.640464e+00
+82       12 WITHCUSTOMCALIB      25.96550              0        7.5           3.616269e+00
+83       12 WITHCUSTOMCALIB       1.02920              1        7.5           3.882818e-01
+84       12 WITHCUSTOMCALIB       5.17070              0        7.5           2.002508e+00
+85       12           MOUSE       1.73610              0         10           9.111412e-01
+86       12           MOUSE       6.76160              0         10           2.270760e+00
+87       12           MOUSE       1.86850              0         10           9.846360e-01
+88       12           MOUSE       2.06670              0          5           1.085453e+00
+89       12           MOUSE       1.50120              0          5           7.657648e-01
+90       12           MOUSE       1.79870              0        7.5           9.465642e-01
+91       12           MOUSE       1.93670              0        7.5           1.020485e+00
+92       12             EYE       0.69800              1        7.5          -3.617622e-05
+93       12             EYE       6.00290              0        7.5           2.151743e+00
+94       12             EYE      48.66040              0        7.5           4.244366e+00
+95       12             EYE      52.83510              0        7.5           4.326676e+00
+96       12             EYE      38.39890              0         10           4.007529e+00
+97       12             EYE      50.65980              0         10           4.284633e+00
+98       12             EYE      20.64010              0          5           3.386736e+00
+99       12             EYE       6.09510              0          5           2.166985e+00
+100      13 WITHCUSTOMCALIB       4.10050              1         10           1.770609e+00
+101      13 WITHCUSTOMCALIB      12.29920              1         10           2.869034e+00
+102      13 WITHCUSTOMCALIB      15.46540              0         10           3.098105e+00
+103      13 WITHCUSTOMCALIB       8.93250              1         10           2.549196e+00
+104      13 WITHCUSTOMCALIB       4.23310              0        7.5           1.802435e+00
+105      13 WITHCUSTOMCALIB       8.73410              0        7.5           2.526735e+00
+106      13 WITHCUSTOMCALIB      35.80220              0          5           3.937509e+00
+107      13 WITHCUSTOMCALIB       7.57180              0          5           2.383931e+00
+108      13           MOUSE       9.93407              0         10           2.655470e+00
+109      13           MOUSE      18.13700              0         10           3.257454e+00
+110      13           MOUSE       3.16431              0         10           1.511435e+00
+111      13           MOUSE       5.19893              0        7.5           2.007953e+00
+112      13           MOUSE       2.63258              0        7.5           1.327464e+00
+113      13           MOUSE       2.66805              0          5           1.340848e+00
+114      13           MOUSE       1.93339              0          5           1.018775e+00
+115      13             EYE       7.26500              0         10           2.342568e+00
+116      13             EYE      20.56610              0         10           3.383144e+00
+117      13             EYE      32.23450              0         10           3.832537e+00
+118      13             EYE       9.46750              0         10           2.607365e+00
+119      13             EYE      12.73170              0        7.5           2.903595e+00
+120      13             EYE      15.16600              0        7.5           3.078556e+00
+121      13             EYE      34.33020              0          5           3.895525e+00
+123      13             EYE       7.40240              0          5           2.361304e+00
+124      14 WITHCUSTOMCALIB      31.36750              1         10           3.805272e+00
+125      14 WITHCUSTOMCALIB      14.80110              0         10           3.054202e+00
+126      14 WITHCUSTOMCALIB       2.30300              0         10           1.193713e+00
+127      14 WITHCUSTOMCALIB      39.53750              0         10           4.036750e+00
+129      14 WITHCUSTOMCALIB       7.76910              1        7.5           2.409654e+00
+130      14 WITHCUSTOMCALIB      28.49810              1          5           3.709337e+00
+132      14 WITHCUSTOMCALIB      28.14200              1          5           3.696763e+00
+133      14           MOUSE       5.33700              0        7.5           2.034164e+00
+134      14           MOUSE       6.40200              0        7.5           2.216110e+00
+135      14           MOUSE       3.02800              0        7.5           1.467402e+00
+136      14           MOUSE       2.57200              0         10           1.304184e+00
+137      14           MOUSE       2.52900              0         10           1.287324e+00
+138      14           MOUSE       4.06900              0          5           1.762897e+00
+139      14           MOUSE       2.33200              0          5           1.206226e+00
+140      14             EYE      17.27400              1         10           3.208702e+00
+141      14             EYE      43.89700              1         10           4.141346e+00
+143      14             EYE      55.33100              1        7.5           4.372833e+00
+144      14             EYE      25.36400              0        7.5           3.592831e+00
+145      14             EYE      16.39900              0          5           3.156720e+00
+147      15 WITHCUSTOMCALIB       6.46940              0        7.5           2.226583e+00
+148      15 WITHCUSTOMCALIB      15.43120              1        7.5           3.095891e+00
+149      15 WITHCUSTOMCALIB       9.83040              1        7.5           2.644980e+00
+150      15 WITHCUSTOMCALIB      10.20530              1         10           2.682407e+00
+151      15 WITHCUSTOMCALIB      11.63250              0         10           2.813303e+00
+152      15 WITHCUSTOMCALIB      12.66420              1          5           2.898279e+00
+153      15 WITHCUSTOMCALIB       6.93400              0          5           2.295937e+00
+154      15           MOUSE       2.56780              0         10           1.302550e+00
+155      15           MOUSE      14.06750              0         10           3.003367e+00
+156      15           MOUSE      22.86450              0         10           3.489085e+00
+157      15           MOUSE       2.83620              0          5           1.401965e+00
+158      15           MOUSE       2.76660              0          5           1.377119e+00
+159      15           MOUSE       5.66830              0        7.5           2.094389e+00
+160      15           MOUSE       6.20100              0        7.5           2.184211e+00
+161      15             EYE      23.83220              0        7.5           3.530538e+00
+162      15             EYE      54.16580              1        7.5           4.351550e+00
+163      15             EYE      21.72890              1        7.5           3.438143e+00
+164      15             EYE       2.37080              0          5           1.222727e+00
+165      15             EYE      20.46730              1          5           3.378328e+00
+166      15             EYE      10.33030              0         10           2.694581e+00
+167      15             EYE      34.09890              0         10           3.888765e+00
+168      16 WITHCUSTOMCALIB      21.76850              1        7.5           3.439964e+00
+169      16 WITHCUSTOMCALIB      23.70130              1        7.5           3.525030e+00
+170      16 WITHCUSTOMCALIB       2.16810              0        7.5           1.133351e+00
+171      16 WITHCUSTOMCALIB      12.76340              1          5           2.906082e+00
+172      16 WITHCUSTOMCALIB       1.26820              0          5           5.970986e-01
+173      16 WITHCUSTOMCALIB       8.49820              0          5           2.499354e+00
+174      16 WITHCUSTOMCALIB      26.86460              1         10           3.650309e+00
+175      16 WITHCUSTOMCALIB       8.20560              0         10           2.464317e+00
+176      16           MOUSE       4.43390              0         10           1.848780e+00
+177      16           MOUSE      14.50820              0         10           3.034214e+00
+ [ reached getOption("max.print") -- omitted 213 rows ]
 ```
 ```R
 Subject =list()
@@ -1172,6 +1340,55 @@ CorrectedSelectionTime = unlist(CorrectedSelectionTime)
 cleanData = data.frame(Subject, Condition, SelectionTime, SelectionError, CorrectedSelectionTime)
 
 head(cleanData, nrow(cleanData))
+  Subject       Condition SelectionTime SelectionError CorrectedSelectionTime
+1        1 WITHCUSTOMCALIB     20.154717              0               3.271930
+2        1           MOUSE      6.908514              0               2.177902
+3        1             EYE     19.961900              0               3.271519
+4       10 WITHCUSTOMCALIB     14.725213              1               2.744837
+5       10           MOUSE      8.051857              0               2.289330
+6       10             EYE     11.919960              1               2.613043
+7       11 WITHCUSTOMCALIB     20.307337              1               3.220111
+8       11           MOUSE      5.019171              0               1.647538
+9       11             EYE     11.342013              9               2.032931
+10      12 WITHCUSTOMCALIB     14.233125              1               2.486339
+11      12           MOUSE      2.524214              0               1.140686
+12      12             EYE     27.998788              1               3.071079
+13      13 WITHCUSTOMCALIB     12.142350              3               2.617194
+14      13           MOUSE      6.238333              0               1.874200
+15      13             EYE     17.395425              0               3.050574
+16      14 WITHCUSTOMCALIB     21.774043              4               3.129384
+17      14           MOUSE      3.752714              0               1.611187
+18      14             EYE     31.653000              3               3.694487
+19      15 WITHCUSTOMCALIB     10.452429              4               2.665340
+20      15           MOUSE      8.138843              0               2.121812
+21      15             EYE     23.856314              3               3.214948
+22      16 WITHCUSTOMCALIB     13.154737              4               2.526938
+23      16           MOUSE      5.652843              0               1.900896
+24      16             EYE     16.400129              2               2.709555
+25      17 WITHCUSTOMCALIB     15.220275              2               2.492316
+26      17           MOUSE      2.547829              0               1.250885
+27      17             EYE     24.206000              0               3.174728
+28      18 WITHCUSTOMCALIB      9.119343              0               2.243012
+29      18           MOUSE      6.433256              0               1.814248
+30      18             EYE     22.956786              0               3.342784
+31       3 WITHCUSTOMCALIB      9.088333              0               2.338212
+32       3           MOUSE      9.595571              0               2.269067
+33       3             EYE     24.070750              1               3.179849
+34       4 WITHCUSTOMCALIB     10.709885              6               2.179101
+35       4           MOUSE      3.843129              0               1.601708
+36       4             EYE     17.529400              3               2.559812
+37       6 WITHCUSTOMCALIB     25.583900              2               3.300988
+38       6           MOUSE      7.361886              0               2.226507
+39       6             EYE     29.490414              1               3.511774
+40       7 WITHCUSTOMCALIB     11.344478              2               2.656651
+41       7           MOUSE      2.425400              1               1.219073
+42       7             EYE     24.366271              3               3.218607
+43       8 WITHCUSTOMCALIB     27.094714              5               3.352907
+44       8           MOUSE     13.329223              0               2.309252
+45       8             EYE     32.965067              2               3.830627
+46       9 WITHCUSTOMCALIB      8.238664             20               1.755537
+47       9           MOUSE      5.395857              0               1.923915
+48       9             EYE     14.882786              6               2.379002
 ```
 ```R
 aov1 <- aov(SelectionTime ~ Condition, cleanData)
@@ -1179,18 +1396,21 @@ summary(aov1)
 plot1<-boxplot(SelectionTime ~ Condition, cleanData, main="Selection Time", 
                xlab="Condition", ylab="Selection Time")
 ```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/SelectionTime.png?raw=true "Selection Time")
 ```R
 aov2 <- aov(SelectionError ~ Condition, cleanData)
 summary(aov2)
 plot2<-boxplot(SelectionError ~ Condition, cleanData, main="Selection Error", 
                xlab="Condition", ylab="Selection Error")
 ```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/SelectionError.png?raw=true "Selection Error")
 ```R
 aov3 <- aov(CorrectedSelectionTime ~ Condition, cleanData)
 summary(aov3)
 plot3<-boxplot(CorrectedSelectionTime ~ Condition, cleanData, main="Corrected Selection Time", 
                xlab="Condition", ylab="Corrected Selection Time")
 ```
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/CorrectedSelectionTime.png?raw=true "Corrected Selection Time")
 
 
 
