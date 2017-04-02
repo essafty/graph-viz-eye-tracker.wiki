@@ -1,7 +1,7 @@
-#Statistics and Results
+# Statistics and Results
 
 The csv files contains data by 16 participants.
-1. First we will load the csv file 
+### 1. First we will load the csv file 
 ```R
 path = "C:/Savitha/HCI/Eye Tracker Data/"
 fileNames = list.files(path=paste(path,"data/", sep=""), pattern="*.csv", full.names=TRUE)
@@ -21,12 +21,12 @@ dataFrame = do.call("rbind", lapply(fileNames, function(x){read.csv(file=x, na.s
 is.data.frame(dataFrame)
 [1] TRUE
 ```
-2.Total number of coloums from all the csv files
+### 2.Total number of coloums from all the csv files
 ```R
 ncol(dataFrame)
 [1] 15
 ```
-3. total number of  rows combining all the participants
+### 3.Total number of  rows combining all the participants
 ```R
 nrow(dataFrame)
 [1] 789677
