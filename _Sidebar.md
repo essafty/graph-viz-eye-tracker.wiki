@@ -1,7 +1,7 @@
 # Experiment
 * [[Statistics Playground]]
 * [[Statistics & Results]]
-** [[Statistics & Results]]
+*[[[Statistics & Results]]]
 # Project Management
 * [[Home]]
 * [[Important Links]]
