@@ -230,3 +230,18 @@ print(length(SelectionTime))
    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
   1.501   3.118   9.432  20.460  25.990 408.200 
 ````
+
+````R
+ lowerq = quantile(SelectionTime)[2]
+ upperq = quantile(SelectionTime)[4]
+ iqr = upperq - lowerq # IQR(ExperimentDiscrepancy) can be used as an alternative
+ 
+ threshold.upper = (iqr * threshold.factor) + upperq
+ print(threshold.upper)
+     75% 
+60.29588 
+ threshold.lower = lowerq - (iqr * threshold.factor)
+ print(threshold.lower)
+      25% 
+-31.18941 
+````
