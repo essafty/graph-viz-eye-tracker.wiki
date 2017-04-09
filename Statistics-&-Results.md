@@ -54,7 +54,7 @@ data = dataFrame[,c(
  
 
 ```
-### 6. Omitting all the data that contains <NA>
+### 6. Omitting all the data that contains NA
 ```R
 data <- na.omit(data)                     
 ```
