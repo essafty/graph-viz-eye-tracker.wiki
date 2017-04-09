@@ -26,9 +26,12 @@ qqline(ExperimentClean)
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot.png?raw=true "Normal Q-Q Plot")
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot1.png?raw=true "Normal Q-Q Plot Line")
 
+#### From the above graph we see that the data does not satisfy the normality condition. We have to also test the Shapiro-Wilk test for normality
+
 ````R
 shapiro.test(ExperimentClean)
 print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
+
 Shapiro-Wilk normality test
 
 data:  ExperimentClean
@@ -41,4 +44,13 @@ W = 0.84025, p-value = 1.767e-13
 data:  ExperimentClean
 D = 0.17418, p-value = 1.211e-05
 alternative hypothesis: two-sided
+````
+
+#### From the results of Shapiro-Wilk test we see that p-value is very much less than 0.05. Hence we conclude that the data is not normal. To make the data normal we use the log function and the test for normality.
+
+````R
+ExperimentCorrected <- ExperimentClean
+ExperimentCorrected = log(ExperimentCorrected)
+ExperimentCorrected = ExperimentCorrected + abs(summary(ExperimentCorrected)[1])
+print(summary(ExperimentCorrected))
 ````
