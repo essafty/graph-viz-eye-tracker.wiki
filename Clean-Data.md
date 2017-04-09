@@ -90,4 +90,16 @@ alternative hypothesis: two-sided
 ````
 #### From One-sample Kolmogorov-Smirnov test we see p-value much closer to 0.05 and from the graphs we see it is closer to normal.
 
+````R
+#Remove wrong selection times from data frame
+data<-data[!(data$SelectionTime < 0),]
+#Remove outliers from data frame
+data<-data[!(data$SelectionTime > threshold.upper | data$SelectionTime < threshold.lower),]
+
+data$CorrectedSelectionTime<-ExperimentCorrected
+
+head(data, nrow(data))
+````
+
+
 
