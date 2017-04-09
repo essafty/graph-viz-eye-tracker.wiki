@@ -53,4 +53,18 @@ ExperimentCorrected <- ExperimentClean
 ExperimentCorrected = log(ExperimentCorrected)
 ExperimentCorrected = ExperimentCorrected + abs(summary(ExperimentCorrected)[1])
 print(summary(ExperimentCorrected))
+
+  Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ 0.8126  1.5140  2.5880  2.5600  3.4660  4.4700 
 ````
+
+````R
+hist(ExperimentCorrected, breaks="FD")
+qqnorm(ExperimentCorrected)
+qqline(ExperimentCorrected)
+shapiro.test(ExperimentCorrected)
+print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
+````
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentedCorrected.png?raw=true "Histogram Of ExperimentedCorrected")
+
+
