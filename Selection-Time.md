@@ -1,4 +1,4 @@
-### Removing negative selection time
+
 ````R
 SelectionTime = subset(data, (SelectionTime > 0), SelectionTime)
 
@@ -224,7 +224,7 @@ print(length(SelectionTime))
 210
 ````
 
-### Here mean is 20.46 seconds, this mean is the combined mean of the three conditions = Eye, Mouse and CustomCalib
+#### Here mean is 20.46 seconds, this mean is the combined mean of the three conditions = Eye, Mouse and CustomCalib
 ````R
  print(summary(SelectionTime))
    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
