@@ -70,3 +70,24 @@ print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=s
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot2.png?raw=true "Normal Q-Q Plot")
 
 ![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot21.png?raw=true "Normal Q-Q Plot")
+
+````R
+shapiro.test(ExperimentCorrected)
+print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
+
+Shapiro-Wilk normality test
+
+data:  ExperimentCorrected
+W = 0.93184, p-value = 5.38e-08
+
+> print(ks.test(ExperimentCorrected, "pnorm", mean=mean(ExperimentCorrected), sd=sd(ExperimentCorrected)))
+
+	One-sample Kolmogorov-Smirnov test
+
+data:  ExperimentCorrected
+D = 0.12498, p-value = 0.004116
+alternative hypothesis: two-sided
+````
+#### From One-sample Kolmogorov-Smirnov test we see p-value much closer to 0.05 and from the graphs we see it is closer to normal.
+
+
