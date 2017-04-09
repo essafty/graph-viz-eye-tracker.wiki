@@ -18,5 +18,27 @@ Min. 1st Qu.  Median    Mean 3rd Qu.    Max.
 #### 1. Normality
 ````R
 hist(ExperimentClean, breaks="FD")
+qqnorm(ExperimentClean)
+qqline(ExperimentClean)
+
 ````
-![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "ANOVA for Selection Time")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/HistogramOfExperimentClean.png?raw=true "Histogram Of ExperimentClean")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot.png?raw=true "Normal Q-Q Plot")
+![Alt Text](https://github.com/Saftophobia/graph-viz-eye-tracker/blob/master/Statistics/images/NormalQQPlot1.png?raw=true "Normal Q-Q Plot Line")
+
+````R
+shapiro.test(ExperimentClean)
+print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
+Shapiro-Wilk normality test
+
+data:  ExperimentClean
+W = 0.84025, p-value = 1.767e-13
+
+> print(ks.test(ExperimentClean, "pnorm", mean=mean(ExperimentClean), sd=sd(ExperimentClean)))
+
+	One-sample Kolmogorov-Smirnov test
+
+data:  ExperimentClean
+D = 0.17418, p-value = 1.211e-05
+alternative hypothesis: two-sided
+````
