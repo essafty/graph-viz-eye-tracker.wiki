@@ -245,3 +245,34 @@ print(length(SelectionTime))
       25% 
 -31.18941 
 ````
+
+````R
+
+Outliers=list()
+ExperimentClean=list()
+for(t in unlist(SelectionTime))
+{
+    if(t > threshold.upper || t < threshold.lower)
+    {
+        Outliers=c(Outliers, as.numeric(t))
+    }
+    else
+    {
+        ExperimentClean=c(ExperimentClean, as.numeric(t))
+    }
+}
+Outliers = unlist(Outliers)
+print(length(Outliers))
+12
+print(summary(Outliers))
+ Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  66.63   70.11   79.20  123.70  128.60  408.20
+
+ExperimentClean = unlist(ExperimentClean)
+print(length(ExperimentClean))
+198
+print(summary(ExperimentClean))
+Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  1.501   3.028   8.866  14.210  21.320  58.170 
+````
+
