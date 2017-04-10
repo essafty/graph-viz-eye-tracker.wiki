@@ -6,6 +6,7 @@
 * [[Repeated-measure ANOVA with Sphercity test]]
 * [[POST-HOC test]]
 * [[Effect Size]]
+* [[Selection Error]]
 
 
 # Project Management
