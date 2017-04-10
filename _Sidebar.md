@@ -3,7 +3,7 @@
 * [[Statistics & Results]]
 * [[Selection Time]]
 * [[Clean Data]]
-* [[ANOVA]]
+* [[Repeated-measure ANOVA with Sphercity test]]
 
 
 # Project Management
