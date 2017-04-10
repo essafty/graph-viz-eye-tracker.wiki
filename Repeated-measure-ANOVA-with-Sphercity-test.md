@@ -43,7 +43,7 @@ library(car) %The car package has Anova() function, which includes Mauchly's tes
 options(contrasts=c("contr.sum", "contr.poly"))
 aov1 <- Anova(model1, idata=data.frame(design1), idesign=~design1, type="III")
 summary(aov1, multivariate=F)
-````
+
 Univariate Type III Repeated-Measures ANOVA Assuming Sphericity
 
                 SS num Df Error SS den Df        F    Pr(>F)    
@@ -69,3 +69,5 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 
           HF eps   Pr(>F[HF])
 design1 1.160635 3.595556e-11
+
+````
