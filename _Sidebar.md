@@ -3,6 +3,7 @@
 * [[Statistics & Results]]
 * [[Selection Time]]
 * [[Clean Data]]
+* [[ANOVA]]
 
 
 # Project Management
