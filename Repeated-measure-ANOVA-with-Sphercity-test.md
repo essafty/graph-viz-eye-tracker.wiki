@@ -71,3 +71,4 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 design1 1.160635 3.595556e-11
 
 ````
+#### The result of “Mauchly Tests for Sphericity” shows p > 0.05 and assume the sphericity and don't need for making any correction on the data. And from the ANOVA test we find our results to be significant.
