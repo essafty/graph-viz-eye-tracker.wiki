@@ -100,6 +100,38 @@ data$CorrectedSelectionTime<-ExperimentCorrected
 
 head(data, nrow(data))
 ````
+#### Calculate means per condition per participant
 
+````R
 
+Subject=list()
+Condition=list()
+SelectionTime=list()
+SelectionError=list()
+CorrectedSelectionTime=list()
+
+for(p in unlist(participants))
+{
+    for(c in unlist(conditions))
+    {
+        pcData = data[data$Subject==p&data$Condition==c,]
+        
+        Subject=c(Subject, p)
+        Condition=c(Condition, c)
+        SelectionTime=c(SelectionTime, mean(unlist(pcData["SelectionTime"])))
+        SelectionError=c(SelectionError, sum(unlist(pcData["SelectionError"])))
+        CorrectedSelectionTime=c(CorrectedSelectionTime, mean(unlist(pcData["CorrectedSelectionTime"])))
+    }
+}
+
+Subject = unlist(Subject)
+Condition = unlist(Condition)
+SelectionTime = unlist(SelectionTime)
+SelectionError = unlist(SelectionError)
+CorrectedSelectionTime=unlist(CorrectedSelectionTime)
+
+cleanData = data.frame(Subject, Condition, SelectionTime, SelectionError, CorrectedSelectionTime)
+
+head(cleanData, nrow(cleanData))
+````
 
