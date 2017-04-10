@@ -5,6 +5,7 @@
 * [[Clean Data]]
 * [[Repeated-measure ANOVA with Sphercity test]]
 * [[POST-HOC test]]
+* [[Effect Size]]
 
 
 # Project Management
