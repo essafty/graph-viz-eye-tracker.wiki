@@ -1,6 +1,6 @@
 
 
-```
+```python
 import os
 files = []
 for root, _, fnames in os.walk("No Videos"):
@@ -8,7 +8,7 @@ for root, _, fnames in os.walk("No Videos"):
 ```
 
 
-```
+```python
 %%capture
 import pandas as pd
 df = pd.DataFrame()
@@ -160,7 +160,7 @@ frame.condition.unique()
 
 
 
-```
+```python
 import numpy as np
 df  = pd.DataFrame(frame, columns=['participantId', 'condition','timeSinceStartup']).groupby(['participantId', 'condition'])
 
@@ -169,7 +169,7 @@ total_time_df = total_time_df[total_time_df.condition.isin(['WITHCUSTOMCALIB', '
 ```
 
 
-```
+```python
 import matplotlib.pyplot as plt
 plt.style.use('ggplot')
 
@@ -179,4 +179,3 @@ plt.show()
 
 
 ![png](ahmed_explore_viz_files/ahmed_explore_viz_5_0.png)
-
